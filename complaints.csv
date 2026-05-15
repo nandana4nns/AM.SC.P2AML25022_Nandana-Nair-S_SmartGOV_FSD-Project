@@ -1,0 +1,54 @@
+complaint_text,label,source
+road thakarna sthalam undu,road,real
+road valare mosham aanu,road,real
+vellam leak aakunnu,water,real
+vellam supply illa,water,real
+street light work cheyyunnilla,electricity,real
+current cut varunnu,electricity,real
+garbage collect cheyyunnilla,cleanliness,real
+waste niranja irikkunnu,cleanliness,real
+drain block aayi,drainage,real
+sewage vellam roadil varunnu,drainage,real
+റോഡ് തകർന്നിരിക്കുന്നു,road,real
+വെള്ളം ചോർച്ച ഉണ്ടാകുന്നു,water,real
+വെള്ളം ലഭിക്കുന്നില്ല,water,real
+വീഥി വിളക്ക് പ്രവർത്തിക്കുന്നില്ല,electricity,real
+വൈദ്യുതി പലപ്പോഴും പോകുന്നു,electricity,real
+മാലിന്യം ശേഖരിക്കുന്നില്ല,cleanliness,real
+ചാലുകൾ തടസ്സപ്പെട്ടിരിക്കുന്നു,drainage,real
+ഡ്രെയിനേജ് പ്രശ്നം ഉണ്ടാകുന്നു,drainage,real
+വഴിയിൽ കുഴികൾ കൂടുതലാണ്,road,real
+വെള്ളം പൈപ്പ് പൊട്ടിയിരിക്കുന്നു,water,real
+complaint_text,label,source
+roadil valiya potholes undu,road,real
+main road thakarna sthithiyil aanu,road,real
+road repair cheyyanam urgently,road,real
+school area il road valare mosham aanu,road,real
+vellam leak aayi roadil varunnu,water,real
+pipe leak karanam vellam nashtam undu,water,real
+vellam supply regular alla,water,real
+houseinu munpil vellam nirthi nilkkunnu,water,real
+street light working alla raathriyil, electricity,real
+light off aayi kidakkunnu full streetil,electricity,real
+electric post damage aayi kidakkunnu,electricity,real
+current cut frequent aayi varunnu,electricity,real
+garbage collect cheyyathe irikkunnu,cleanliness,real
+waste road side il koodi varunnu,cleanliness,real
+plastic waste niranja irikkunnu,cleanliness,real
+garbage smell karanam stay cheyyan pattunnilla,cleanliness,real
+drain block aayi vellam purath varunnu,drainage,real
+drainage system correct alla ivide,drainage,real
+sewage vellam roadil koodi pokunnu,drainage,real
+drain clean cheyyanam urgent aayi,drainage,real
+റോഡിൽ വലിയ കുഴികൾ ഉണ്ടാകുന്നു,road,real
+വഴി സഞ്ചരിക്കാൻ വളരെ ബുദ്ധിമുട്ടാണ്,road,real
+വെള്ളം ചോർച്ച കാരണം റോഡ് നനഞ്ഞിരിക്കുന്നു,water,real
+വീട്ടിനു മുന്നിൽ വെള്ളം കെട്ടിക്കിടക്കുന്നു,water,real
+വെള്ളം ലഭിക്കുന്ന സമയം കുറവാണ്,water,real
+വീഥി വിളക്കുകൾ പ്രവർത്തിക്കുന്നില്ല,electricity,real
+വൈദ്യുതി പലപ്പോഴും പോകുന്നു,electricity,real
+ഇലക്ട്രിക് പോസ്റ്റ് അപകടാവസ്ഥയിൽ ആണ്,electricity,real
+മാലിന്യം ശേഖരിക്കാത്തതിനാൽ ദുർഗന്ധം ഉണ്ടാകുന്നു,cleanliness,real
+വഴിയരികിൽ മാലിന്യം കെട്ടിക്കിടക്കുന്നു,cleanliness,real
+ചാലുകൾ തടസ്സപ്പെട്ടതിനാൽ വെള്ളം കയറുന്നു,drainage,real
+ഡ്രെയിനേജ് വെള്ളം പുറത്തേക്ക് ഒഴുകുന്നു,drainage,real
